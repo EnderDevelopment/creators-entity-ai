@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "aimaker",
+  "version": "1.0.0",
+  "name": "AI Maker",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.aimaker.AiMakerMod"
+    ],
+    "client": [
+      "com.example.aimaker.client.AiMakerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
